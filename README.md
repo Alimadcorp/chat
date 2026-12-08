@@ -6,4 +6,4 @@ Works on LogMad (log.alimad.co)
 
 Realtime based on MadSocket (ws.alimad.co)
 
-Experience the app at https://chat.alimad.co
+Experience the app at https://legacy.chat.alimad.co
